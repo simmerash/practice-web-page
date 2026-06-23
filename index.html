@@ -1,45 +1,138 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="utf-8">
+    <style>
+        body {background-color:rgba(191, 225, 255, 0.627); font-family: Verdana, Arial, sans-serif;}
+        h1 {font-family: Georgia, Garamond, 'Times New Roman', Times, serif;}
+        h2 {font-family: Georgia, Garamond, 'Times New Roman', Times, serif;}
+        .p1 {font-family: "Comic Sans MS", cursive}
+        a:link {color:blue} 
+        a:visited {color:rgb(17, 118, 48)}
+        a:hover {color:rgb(207, 5, 5); background-color: blanchedalmond;}
+        a:active {color: rgb(0, 0, 0); background-color: yellow;}
+        input:focus {background-color: yellow; width: 25%;}
+        thead {color:black; background-color: rgb(213, 181, 141);}
+        tbody {color:rgb(74, 25, 120); background-color: bisque;}
+        table, th, td {border: 1px solid black;}
+    </style>
     <title>Basic Web Page</title>
-        </head>
+</head>
 <body><a href="#maincontent">Skip to main content</a>
+    <p><img src="https://www.warriorcats.com/wp-content/uploads/2026/05/Screenshot-2026-05-28-at-13.35.12.png" alt="Warrior Cats Character Banner" aria-describedby="description" style="100%"> </p> 
+        <p id="description">Eight cats in different poses. From left to right: 
+            <br> Jayfeather, walking left, is a blind blue-eyed, slim-bodied, short-hair tabby cat with some Siamese breed features like large ears and a pointed snout. 
+            <br> Brightheart, a short-haired orange and white cat missing her right ear and eye with scars of missing fur along her chest, back, and legs is posed with her tail high, smiling and looking to the left of the screen with her blue eye. 
+            <br> Graystripe, a gray, amber-eyed, medium-length haired cat with dark gray stripe running down his back is crouching down as if to pounce on the viewer. 
+            <br> Fireheart, a short-haired orange tabby stares downs the viewer with his green eyes confidently, tail high in the sky and chest puffed out. 
+            <br> Tigerclaw, a brown medium-haired tabby with amber eyes and a slit of his right ear missing sneers downward, claws extended. 
+            <br> Squirrelflight, an orange long-haired tabby with green eyes matching Fireheart's, mirrors Fireheart with her body mostly in side-profile, showing off her incredibly fluffy tail and left white paw. 
+            <br> Scourge, a black cat with a white right paw and icy-blue eyes staring down the viewer, sits with his front claws extended. A slit from his left ear is missing, there are thin scars on his front legs, and he wears a purple collar fashioned with fangs from his enemies.
+            <br> Tawnypelt, a medium-haired brown, orange, and white cat leaps to the right. A slit is in her right ear and two thin scars run across the bridge of her nose. Her piercing green eyes are determined to land on whatever it is she is staring at.
+        </p>
+        <p>Image from <a href="https://warriorcats.com/content/article/new-character-artwork-from-johanna-tarkela" target="_blank" alt="Warrior Cats website"> Warrior Cats website.</a> Artist: <a href="https://johannatarkela.com/" target="_blank" alt="artist's website">Johanna Tarkela</a>.</p>
+            <!--Did I explicitly receive permission to use this image? ...No. In my defense, this is a class assignment, I am making no money from this, I am not using it to advertise any services, I am linking to the original source as well as the artist's webpage, so should the copyright holders somehow ever see this and would like me to remove this, find a way to contact me I guess?-->
     <main id="maincontent">
-    <h1>Heading 1: Hello World, Meet Paragraphs</h1>
-        <p>This is a paragraph of text.</p>
-        <p align="right">This is another paragraph of text, but right-aligned.</p>
-        <p align="center">This is yet another paragraph of text, but center-aligned.</p>
-     <p>This paragraph has <u>underlined text</u> and <emp>emphasis</emp> and <strong>strong</strong> text. </p>
-    <h2>Heading 2: All About Lists</h2>
+    <h1>Hello World</h1>
+        <p>Somewhere in the depths of my memory is years and years and years of Warrior Cats knowledge. My best friend and I devoured these books like no one's business. One quote still lingers today; a prophecy foretold:</p>
+        <p class="p1" align="center"><em>"Blood will spill blood, and the river will run red."</em></p>
+        <p align="right">Erin Hunter, <em>Warriors: The New Prophecy -- Starlight</em></p>
+        <p>This paragraph has <u>underlined text</u> and <em>emphasis</em> and <strong>strong</strong> text. </p>
+    <h2>All About Lists</h2>
         <p>Let's look at lists:</p>
             <ul> Unordered
                 <li>Item 1</li>
-             <li>Item 2</li>
-             <li>Item 3</li> 
-                 </ul>
+                <li>Item 2</li>
+                <li>Item 3</li> 
+            </ul>
             <ol> Ordered
-              <li>First item</li> 
+                <li>First item</li> 
                 <li>Second item</li>
                 <li>Third item</li>
-                    </ol>
+            </ol>
         <p> Did you know there's another kind of list?
             <dl> Description
                  <dt>Term 1</dt>
                     <dd>Definition of term 1</dd>
                 <dt>Term 2</dt>
                     <dd>Definition of term 2</dd>
-                        </dl>
-                            </p>
-    <h2>Heading 3: Filler</h2>
+            </dl>
+        </p>
+    <h2>Filler</h2>
         <p>The heading is still H2 but it's the third heading to appear on this page... If I did everything correctly???</p>
         <p>I want to confess something funny. <sup>When I was 10, I was obsessed with the Warriors book series by Erin Hunter. That's not the secret, though.</sup></p>
         <p>I found the author's website, and from there I found <sub>fan websites where other tweens and teens (<i><style-color:red>questionable</style-color:red></i>) would roleplay their original characters.</sub></p>
         <p> Sometimes I wonder if I've ever crossed paths with any of these people, who I used to consider friends, and we just never knew it.</p>
-    <h3>Heading 4: The Never-ending Feline Fantasy</h3>
-    <p>Before going off to college, I sold most, if not all of my books. Including every single Warriors book I had in my possession. Something like 25+ books and graphic novels. Can you believe there are EVEN MORE BOOKS NOW???</p>
-   <br> <a href="http://www.erinhunter.com/books/warriors/">All of the Warriors Books currently out now</a> <br>
+    <h3>My Favorite Book Series as a Kid</h3>
+        <p>Before going off to college, I sold most, if not all of my books. Including every single Warriors book I had in my possession. Something like 25+ books and graphic novels. Can you believe there are <emp>EVEN MORE BOOKS NOW???</emp></p>
+        <p> Seriously, take a look at <a href="http://www.warriorcats.com" target="_blank">all of the Warriors books currently out</a>. </p> 
+        <br> 
+        <p>The fandom is very talented. Many people use a different website called Deviant Art to post their fan art. Here is an example of fan art, by Deviant Art user Jurass1cWarr1ors: <br> 
+        <img src="https://www.warriorcats.com/wp-content/uploads/2026/06/Jurass1cWarr1ors-DeviantArt.png" alt="six differently colored cartoon-styled cats overlooking a sunset from a hill" style="width:401px;height:267px;"> </p>
+        <br>
+        <p>I think this might be a good time for me to list all of my favorite Warriors:
+        <table>
+            <!--In certain cases, according to webaim.org, the summary attribute can aid in table clarity. It also advises NOT to use summary unless absolutely necessary as screen-reader support is spotty. Less is more, so I have simply put a code note here to indicate my choice of frogoing a table summary.-->
+            <caption>Ashley's Favorite Warrior Cats</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Name</th>
+                    <th scope="col">Clan</th>
+                    <th scope="col">First Appearance</th>
+                    <th scope="col">Favorite Quote</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td scope="row">Firestar</th>
+                    <td>Thunderclan</td>
+                    <td><em>Warriors: The Prophecies Begin -- Into the Wild</em></td>
+                    <td>TBD</td> 
+                </tr>
+                <tr>
+                    <td scope="row">Brambleclaw</th>
+                    <td>Thunderclan</td>
+                    <td><em>Warriors: The Prophecies Begin -- Forest of Secrets</em></td>
+                    <td>TBD</td>
+                </tr>
+                <tr>
+                    <td scope="row">Hawkfrost</th>
+                    <td>Riverclan</td>
+                    <td><em>Warriors: The New Prophecy -- Midnight</em></td>
+                    <td>TBD</td>
+                </tr>
+            </tbody>
+        </table>
+        <br>Once I re-read the books, I'll remember the rest of my favorite quotes...<br><br>
+        <br>Do you have a favorite book?<br>
+        <br><label for="name">First Name:</label> <br>
+            <input id="name" type="text" autocomplete="name">
+        <br><br><label for="book">Type the title of your favorite book:</label><br>
+            <textarea id="book" autocomplete="bookname"></textarea><br><br>
+        <fieldset>
+            <legend>I confirm this is my favorite book:</legend>
+                <input id="yes" type="radio" name="yes" value="yes">
+                    <label for="yes">Yes</label><br>
+                <input id="no" type="radio" name="no" value="no">
+                    <label for="no">No</label><br>
+                <input id="more" type="radio" name="more" value="more">
+                    <label for="more">I have more than one favorite!</label>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Consumer survey:</legend>
+                <input id="local" type="checkbox" name="bookstores" value="local">
+                    <label for="local">I like to shop at local bookstores</label><br>
+                <input id="online" type="checkbox" name="bookstores" value="online">
+                    <label for="online">I like to shop online</label><br>
+                <input id="bigbox" type="checkbox" name="bookstores" value="bigbox">
+                    <label for="bigbox">I like to shop at big box stores like Barnes and Noble</label><br>
+                <input id="library" type="checkbox" name="bookstores" value="library">
+                    <label for="library">I prefer to get my books from the library</label>
+</fieldset>
+    </p>
     </body>
 </html>
-what's left: 
-basic: a simple image incl. alt attribute
-evrything else on the sheet
+<!-- 
+Your page must render correctly. Make sure to open and check your webpage using your default browser. If it is not rendering correctly, re-check your code to fix any issues that you identify.
+nav reads as nav or navigation, with <nav aria-label="Primary navigation"> would read as that instead bc aria labels override og html name; aria-hidden=true HIDES INFO  -->
